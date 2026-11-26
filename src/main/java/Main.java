@@ -39,6 +39,8 @@ public class Main extends GameApp {
         coins = new Coin[] {
             new Coin(rand.nextInt(maxX), rand.nextInt(maxY)),
             new Coin(rand.nextInt(maxX), rand.nextInt(maxY)),
+            new Coin(rand.nextInt(maxX), rand.nextInt(maxY)),
+            new Coin(rand.nextInt(maxX), rand.nextInt(maxY)),
             new Coin(rand.nextInt(maxX), rand.nextInt(maxY))
         };
         won = false;
